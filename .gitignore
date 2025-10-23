@@ -1,0 +1,2 @@
+node_modules
+*.json  # មិនអើពើไฟล์ JSON ទាំងអស់ (រួមទាំង Service Account Key)
